@@ -1,5 +1,10 @@
 package com.enderio.endergy.datagen;
 
+import com.enderio.endergy.datagen.common.loot.EndergyBlockLootProvider;
+import com.enderio.endergy.datagen.common.tags.EndergyBlockTagsProvider;
+import java.util.List;
+import net.minecraft.data.loot.LootTableProvider;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import com.enderio.endergy.datagen.client.EndergyBlockStateProvider;
 import com.enderio.endergy.datagen.client.EndergyItemModelProvider;
 import com.enderio.endergy.datagen.client.EndergyLanguageProvider;
@@ -39,6 +44,9 @@ public class EnderIOEndergyDataGen {
         generator.addProvider(event.includeServer(), new EndergyRecipeProvider(packOutput, lookupProvider));
 
         generator.addProvider(event.includeServer(), new GrindingBallDataMapProvider(packOutput, lookupProvider));
+        generator.addProvider(event.includeServer(), new LootTableProvider(packOutput, Set.of(),
+            List.of(new LootTableProvider.SubProviderEntry(EndergyBlockLootProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
+        generator.addProvider(event.includeServer(), new EndergyBlockTagsProvider(packOutput, lookupProvider, existingFileHelper));
 
         generator.addProvider(event.includeClient(), new EndergyLanguageProvider(packOutput));
         generator.addProvider(event.includeClient(), new EndergyBlockStateProvider(packOutput, existingFileHelper));
