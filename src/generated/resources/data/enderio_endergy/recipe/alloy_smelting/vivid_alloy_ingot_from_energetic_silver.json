@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/silver"
+      }
+    }
+  ],
+  "type": "enderio:alloy_smelting",
+  "energy": 10000,
+  "experience": 0.3,
+  "inputs": [
+    {
+      "count": 1,
+      "tag": "c:ender_pearls"
+    },
+    {
+      "count": 1,
+      "item": "enderio_endergy:energetic_silver_ingot"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "enderio_endergy:vivid_alloy_ingot"
+  }
+}

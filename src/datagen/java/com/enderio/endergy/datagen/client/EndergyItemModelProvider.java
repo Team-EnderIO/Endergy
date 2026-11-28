@@ -41,13 +41,32 @@ public class EndergyItemModelProvider extends ItemModelProvider {
         basicItem(EndergyItems.STELLAR_ALLOY_BALL.get());
         basicItem(EndergyItems.VIVID_ALLOY_BALL.get());
 
+        // Alloys and grinding balls ported from 1.12
+        basicItem(EndergyItems.ENERGETIC_SILVER_INGOT.get());
+        basicItem(EndergyItems.ENERGETIC_SILVER_NUGGET.get());
+        basicItem(EndergyItems.ENERGETIC_SILVER_BALL.get());
+        basicItem(EndergyItems.CRYSTALLINE_PINK_SLIME_INGOT.get());
+        basicItem(EndergyItems.CRYSTALLINE_PINK_SLIME_NUGGET.get());
+        basicItem(EndergyItems.CRYSTALLINE_PINK_SLIME_BALL.get());
+
         // Capacitors
+        basicItem(EndergyItems.SILVER_CAPACITOR.get());
+        basicItem(EndergyItems.ENERGETIC_SILVER_CAPACITOR.get());
         basicItem(EndergyItems.GRAINY_CAPACITOR.get());
         basicItem(EndergyItems.VIVID_CAPACITOR.get());
         basicItem(EndergyItems.CRYSTALLINE_CAPACITOR.get());
         basicItem(EndergyItems.MELODIC_CAPACITOR.get());
         basicItem(EndergyItems.STELLAR_CAPACITOR.get());
         basicItem(EndergyItems.TOTEMIC_CAPACITOR.get());
+
+        // Stellar Alloy Equipment
+        handheldItem(EndergyItems.STELLAR_ALLOY_SWORD.get());
+        handheldItem(EndergyItems.STELLAR_ALLOY_PICKAXE.get());
+        handheldItem(EndergyItems.STELLAR_ALLOY_AXE.get());
+        basicItem(EndergyItems.STELLAR_ALLOY_HELMET.get());
+        basicItem(EndergyItems.STELLAR_ALLOY_CHESTPLATE.get());
+        basicItem(EndergyItems.STELLAR_ALLOY_LEGGINGS.get());
+        basicItem(EndergyItems.STELLAR_ALLOY_BOOTS.get());
 
         // region Blocks
 
@@ -57,6 +76,9 @@ public class EndergyItemModelProvider extends ItemModelProvider {
         simpleBlockItem(EndergyBlocks.MELODIC_ALLOY_BLOCK.get());
         simpleBlockItem(EndergyBlocks.STELLAR_ALLOY_BLOCK.get());
         simpleBlockItem(EndergyBlocks.VIVID_ALLOY_BLOCK.get());
+
+        simpleBlockItem(EndergyBlocks.ENERGETIC_SILVER_BLOCK.get());
+        simpleBlockItem(EndergyBlocks.CRYSTALLINE_PINK_SLIME_BLOCK.get());
 
         // endregion
     }

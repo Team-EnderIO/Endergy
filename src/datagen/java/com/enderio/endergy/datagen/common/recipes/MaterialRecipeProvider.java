@@ -6,6 +6,7 @@ import com.enderio.endergy.common.init.EndergyBlocks;
 import com.enderio.endergy.common.init.EndergyItems;
 import com.enderio.enderio.EnderIO;
 import com.enderio.enderio.foundation.tag.EIOTags;
+import com.enderio.enderio.init.EIOBlocks;
 import com.enderio.enderio.init.EIOItems;
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
 import net.minecraft.core.HolderLookup;
@@ -27,6 +28,119 @@ public class MaterialRecipeProvider extends SubRecipeProvider {
         addAlloys(recipeOutput);
         addCapacitors(recipeOutput);
         addGrindingBalls(recipeOutput);
+        addSilverCapacitors(recipeOutput);
+        addStellarEquipment(recipeOutput);
+    }
+
+    // 1.12 used the Sentient Ender skull, which does not exist anymore; the Enderman Head stands in for it.
+    private void addStellarEquipment(RecipeOutput recipeOutput) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, EndergyItems.STELLAR_ALLOY_HELMET.get())
+                .pattern("III")
+                .pattern("IHI")
+                .define('I', EndergyItems.STELLAR_ALLOY_INGOT)
+                .define('H', EIOBlocks.ENDERMAN_HEAD)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.STELLAR_ALLOY_INGOT.get()))
+                .save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, EndergyItems.STELLAR_ALLOY_CHESTPLATE.get())
+                .pattern("IHI")
+                .pattern("III")
+                .pattern("III")
+                .define('I', EndergyItems.STELLAR_ALLOY_INGOT)
+                .define('H', EIOBlocks.ENDERMAN_HEAD)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.STELLAR_ALLOY_INGOT.get()))
+                .save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, EndergyItems.STELLAR_ALLOY_LEGGINGS.get())
+                .pattern("III")
+                .pattern("IHI")
+                .pattern("I I")
+                .define('I', EndergyItems.STELLAR_ALLOY_INGOT)
+                .define('H', EIOBlocks.ENDERMAN_HEAD)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.STELLAR_ALLOY_INGOT.get()))
+                .save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, EndergyItems.STELLAR_ALLOY_BOOTS.get())
+                .pattern("IHI")
+                .pattern("I I")
+                .define('I', EndergyItems.STELLAR_ALLOY_INGOT)
+                .define('H', EIOBlocks.ENDERMAN_HEAD)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.STELLAR_ALLOY_INGOT.get()))
+                .save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, EndergyItems.STELLAR_ALLOY_SWORD.get())
+                .pattern("I")
+                .pattern("I")
+                .pattern("H")
+                .define('I', EndergyItems.STELLAR_ALLOY_INGOT)
+                .define('H', EIOBlocks.ENDERMAN_HEAD)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.STELLAR_ALLOY_INGOT.get()))
+                .save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, EndergyItems.STELLAR_ALLOY_PICKAXE.get())
+                .pattern("III")
+                .pattern(" H ")
+                .pattern(" R ")
+                .define('I', EndergyItems.STELLAR_ALLOY_INGOT)
+                .define('H', EIOBlocks.ENDERMAN_HEAD)
+                .define('R', EIOItems.INFINITY_ROD)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.STELLAR_ALLOY_INGOT.get()))
+                .save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, EndergyItems.STELLAR_ALLOY_AXE.get())
+                .pattern("II")
+                .pattern("IH")
+                .pattern(" R")
+                .define('I', EndergyItems.STELLAR_ALLOY_INGOT)
+                .define('H', EIOBlocks.ENDERMAN_HEAD)
+                .define('R', EIOItems.INFINITY_ROD)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.STELLAR_ALLOY_INGOT.get()))
+                .save(recipeOutput);
+    }
+
+    private void addSilverCapacitors(RecipeOutput recipeOutput) {
+        var withSilver = recipeOutput.withConditions(EndergyRecipeConditions.hasTag("c:ingots/silver"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, EndergyItems.SILVER_CAPACITOR.get())
+                .pattern(" NG")
+                .pattern("NLN")
+                .pattern("GN ")
+                .define('N', EndergyRecipeConditions.tag("c:nuggets/silver"))
+                .define('L', EndergyRecipeConditions.tag("c:ingots/lead"))
+                .define('G', EIOTags.Items.DUSTS_GRAINS_OF_INFINITY)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EIOItems.GRAINS_OF_INFINITY.get()))
+                .save(recipeOutput.withConditions(EndergyRecipeConditions.hasTag("c:nuggets/silver"),
+                        EndergyRecipeConditions.hasTag("c:ingots/lead")));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, EndergyItems.ENERGETIC_SILVER_CAPACITOR.get())
+                .pattern(" I ")
+                .pattern("CDC")
+                .pattern(" I ")
+                .define('I', EndergyItems.ENERGETIC_SILVER_INGOT)
+                .define('C', EndergyItems.SILVER_CAPACITOR)
+                .define('D', EndergyRecipeConditions.tag("c:dusts/coal"))
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.ENERGETIC_SILVER_INGOT.get()))
+                .save(withSilver);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, EndergyItems.VIVID_CAPACITOR.get())
+                .pattern(" I ")
+                .pattern("CGC")
+                .pattern(" I ")
+                .define('I', EndergyItems.VIVID_ALLOY_INGOT)
+                .define('C', EndergyItems.ENERGETIC_SILVER_CAPACITOR)
+                .define('G', Tags.Items.DUSTS_GLOWSTONE)
+                .unlockedBy("has_ingredient",
+                        InventoryChangeTrigger.TriggerInstance.hasItems(EndergyItems.VIVID_ALLOY_INGOT.get()))
+                .save(withSilver, EnderIOEndergy.rl("vivid_capacitor_from_energetic_silver"));
     }
 
     private void addAlloys(RecipeOutput recipeOutput) {
@@ -40,6 +154,10 @@ public class MaterialRecipeProvider extends SubRecipeProvider {
                 EndergyBlocks.STELLAR_ALLOY_BLOCK.get());
         makeMaterialRecipes(recipeOutput, EndergyItems.VIVID_ALLOY_INGOT.get(), EndergyItems.VIVID_ALLOY_NUGGET.get(),
                 EndergyBlocks.VIVID_ALLOY_BLOCK.get());
+        makeMaterialRecipes(recipeOutput, EndergyItems.ENERGETIC_SILVER_INGOT.get(), EndergyItems.ENERGETIC_SILVER_NUGGET.get(),
+                EndergyBlocks.ENERGETIC_SILVER_BLOCK.get());
+        makeMaterialRecipes(recipeOutput, EndergyItems.CRYSTALLINE_PINK_SLIME_INGOT.get(), EndergyItems.CRYSTALLINE_PINK_SLIME_NUGGET.get(),
+                EndergyBlocks.CRYSTALLINE_PINK_SLIME_BLOCK.get());
     }
 
     private void addCapacitors(RecipeOutput recipeOutput) {
@@ -115,6 +233,8 @@ public class MaterialRecipeProvider extends SubRecipeProvider {
         grindingBall(recipeOutput, EndergyItems.MELODIC_ALLOY_BALL.get(), EndergyItems.MELODIC_ALLOY_INGOT.get());
         grindingBall(recipeOutput, EndergyItems.STELLAR_ALLOY_BALL.get(), EndergyItems.STELLAR_ALLOY_INGOT.get());
         grindingBall(recipeOutput, EndergyItems.VIVID_ALLOY_BALL.get(), EndergyItems.VIVID_ALLOY_INGOT.get());
+        grindingBall(recipeOutput, EndergyItems.ENERGETIC_SILVER_BALL.get(), EndergyItems.ENERGETIC_SILVER_INGOT.get());
+        grindingBall(recipeOutput, EndergyItems.CRYSTALLINE_PINK_SLIME_BALL.get(), EndergyItems.CRYSTALLINE_PINK_SLIME_INGOT.get());
     }
 
     // region Helpers

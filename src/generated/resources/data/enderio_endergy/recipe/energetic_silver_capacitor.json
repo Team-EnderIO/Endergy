@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/silver"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "enderio_endergy:silver_capacitor"
+    },
+    "D": {
+      "tag": "c:dusts/coal"
+    },
+    "I": {
+      "item": "enderio_endergy:energetic_silver_ingot"
+    }
+  },
+  "pattern": [
+    " I ",
+    "CDC",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio_endergy:energetic_silver_capacitor"
+  }
+}

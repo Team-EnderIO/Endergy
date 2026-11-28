@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "enderio:enderman_head"
+    },
+    "I": {
+      "item": "enderio_endergy:stellar_alloy_ingot"
+    }
+  },
+  "pattern": [
+    "I",
+    "I",
+    "H"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio_endergy:stellar_alloy_sword"
+  }
+}

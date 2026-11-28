@@ -29,6 +29,13 @@ public class ConduitsBootstrap {
         register(context, EndergyConduits.MELODIC_ENERGY, (desc) -> new EnergyConduit(EnderIOEndergy.rl("block/conduit/melodic_energy"), desc, 768_000));
         register(context, EndergyConduits.STELLAR_ENERGY, (desc) -> new EnergyConduit(EnderIOEndergy.rl("block/conduit/stellar_energy"), desc, Integer.MAX_VALUE));
 
+        // Conduits ported from 1.12 Endergy.
+        register(context, EndergyConduits.ALUMINIUM_ENERGY, (desc) -> new EnergyConduit(EnderIOEndergy.rl("block/conduit/aluminium_energy"), desc, 120));
+        register(context, EndergyConduits.SILVER_ENERGY, (desc) -> new EnergyConduit(EnderIOEndergy.rl("block/conduit/silver_energy"), desc, 16_000));
+        register(context, EndergyConduits.ELECTRUM_ENERGY, (desc) -> new EnergyConduit(EnderIOEndergy.rl("block/conduit/electrum_energy"), desc, 32_000));
+        register(context, EndergyConduits.ENERGETIC_SILVER_ENERGY, (desc) -> new EnergyConduit(EnderIOEndergy.rl("block/conduit/energetic_silver_energy"), desc, 96_000));
+        register(context, EndergyConduits.CRYSTALLINE_PINK_SLIME_ENERGY, (desc) -> new EnergyConduit(EnderIOEndergy.rl("block/conduit/crystalline_pink_slime_energy"), desc, 576_000));
+
 //        register(context, EndergyConduits.CRYSTALLINE_FLUID, (desc) -> new FluidConduit(EnderIO.rl("block/conduit/ender_fluid"), desc,
 //                Optional.of(EndergyCreativeTabs.MAIN), 128_000, true, true));
 //        register(context, EndergyConduits.MELODIC_FLUID, (desc) -> new FluidConduit(EnderIO.rl("block/conduit/ender_fluid"), desc,

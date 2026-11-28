@@ -12,6 +12,18 @@
       "OutputMultiplier": 1.8,
       "PowerUse": 1.45
     },
+    "enderio_endergy:crystalline_pink_slime_grinding_ball": {
+      "BonusMultiplier": 1.55,
+      "Durability": 80000,
+      "OutputMultiplier": 1.75,
+      "PowerUse": 1.55
+    },
+    "enderio_endergy:energetic_silver_grinding_ball": {
+      "BonusMultiplier": 1.1,
+      "Durability": 80000,
+      "OutputMultiplier": 1.6,
+      "PowerUse": 1.1
+    },
     "enderio_endergy:melodic_alloy_grinding_ball": {
       "BonusMultiplier": 1.45,
       "Durability": 80000,

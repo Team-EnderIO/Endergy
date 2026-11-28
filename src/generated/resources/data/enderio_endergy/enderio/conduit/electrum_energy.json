@@ -1,0 +1,8 @@
+{
+  "type": "enderio:energy",
+  "description": {
+    "translate": "conduit.enderio_endergy.electrum_energy"
+  },
+  "texture": "enderio_endergy:block/conduit/electrum_energy",
+  "transfer_rate": 32000
+}

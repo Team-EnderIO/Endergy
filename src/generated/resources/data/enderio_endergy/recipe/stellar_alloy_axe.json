@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "enderio:enderman_head"
+    },
+    "I": {
+      "item": "enderio_endergy:stellar_alloy_ingot"
+    },
+    "R": {
+      "item": "enderio:infinity_rod"
+    }
+  },
+  "pattern": [
+    "II",
+    "IH",
+    " R"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio_endergy:stellar_alloy_axe"
+  }
+}

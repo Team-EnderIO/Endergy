@@ -1,0 +1,8 @@
+{
+  "type": "enderio:energy",
+  "description": {
+    "translate": "conduit.enderio_endergy.energetic_silver_energy"
+  },
+  "texture": "enderio_endergy:block/conduit/energetic_silver_energy",
+  "transfer_rate": 96000
+}

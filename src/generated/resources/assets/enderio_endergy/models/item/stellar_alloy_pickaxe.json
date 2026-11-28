@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "enderio_endergy:item/stellar_alloy_pickaxe"
+  }
+}

@@ -22,6 +22,8 @@ public class EndergyBlockStateProvider extends BlockStateProvider {
         simpleBlock(EndergyBlocks.MELODIC_ALLOY_BLOCK.get());
         simpleBlock(EndergyBlocks.STELLAR_ALLOY_BLOCK.get());
         simpleBlock(EndergyBlocks.VIVID_ALLOY_BLOCK.get());
+        simpleBlock(EndergyBlocks.ENERGETIC_SILVER_BLOCK.get());
+        simpleBlock(EndergyBlocks.CRYSTALLINE_PINK_SLIME_BLOCK.get());
     }
 
     private ResourceLocation key(Block block) {

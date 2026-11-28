@@ -71,7 +71,21 @@ public class AlloyRecipeProvider extends SubRecipeProvider {
                     SizedIngredient.of(EIOTags.Items.DUSTS_GRAINS_OF_THE_END, 1)),
                 20000, 0.3f, recipeOutput);
 
-        // TODO: No recipe for crystalline pink slime or energetic silver?
+        // Silver progression, only available when another mod provides silver.
+        var withSilver = recipeOutput.withConditions(EndergyRecipeConditions.hasTag("c:ingots/silver"));
+
+        build(new ItemStack(EndergyItems.ENERGETIC_SILVER_INGOT.get()),
+                List.of(SizedIngredient.of(Tags.Items.DUSTS_REDSTONE, 1),
+                    SizedIngredient.of(EndergyRecipeConditions.tag("c:ingots/silver"), 1),
+                    SizedIngredient.of(Tags.Items.DUSTS_GLOWSTONE, 1)),
+                10000, 0.3f, withSilver);
+
+        build(new ItemStack(EndergyItems.VIVID_ALLOY_INGOT.get()), "from_energetic_silver",
+                List.of(SizedIngredient.of(Tags.Items.ENDER_PEARLS, 1),
+                    SizedIngredient.of(EndergyItems.ENERGETIC_SILVER_INGOT, 1)),
+                10000, 0.3f, withSilver);
+
+        // Crystalline pink slime needs Industrial Foregoing, so its recipe is a hand written file in src/main/resources.
 
         // endregion
     }

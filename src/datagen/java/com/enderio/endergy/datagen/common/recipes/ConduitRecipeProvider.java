@@ -139,5 +139,53 @@ public class ConduitRecipeProvider extends SubRecipeProvider {
             .define('C', ConduitIngredient.of(melodicEnergyConduit))
             .unlockedBy("has_ingredient", InventoryChangeTrigger.TriggerInstance.hasItems(EIOItems.CONDUIT_BINDER))
             .save(recipeOutput, EnderIOEndergy.rl("stellar_energy_conduit_upgrade"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ConduitBlockItem.getStackFor(conduitRegistry.getOrThrow(EndergyConduits.ALUMINIUM_ENERGY), 8))
+            .pattern("BBB")
+            .pattern("IGI")
+            .pattern("BBB")
+            .define('B', EIOItems.CONDUIT_BINDER)
+            .define('G', EIOTags.Items.DUSTS_GRAINS_OF_INFINITY)
+            .define('I', EndergyRecipeConditions.tag("c:ingots/aluminum"))
+            .unlockedBy("has_ingredient", InventoryChangeTrigger.TriggerInstance.hasItems(EIOItems.CONDUIT_BINDER))
+            .save(recipeOutput.withConditions(EndergyRecipeConditions.hasTag("c:ingots/aluminum")), EnderIOEndergy.rl("aluminium_energy_conduit"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ConduitBlockItem.getStackFor(conduitRegistry.getOrThrow(EndergyConduits.SILVER_ENERGY), 8))
+            .pattern("BBB")
+            .pattern("IGI")
+            .pattern("BBB")
+            .define('B', EIOItems.CONDUIT_BINDER)
+            .define('G', EIOTags.Items.DUSTS_GRAINS_OF_INFINITY)
+            .define('I', EndergyRecipeConditions.tag("c:ingots/silver"))
+            .unlockedBy("has_ingredient", InventoryChangeTrigger.TriggerInstance.hasItems(EIOItems.CONDUIT_BINDER))
+            .save(recipeOutput.withConditions(EndergyRecipeConditions.hasTag("c:ingots/silver")), EnderIOEndergy.rl("silver_energy_conduit"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ConduitBlockItem.getStackFor(conduitRegistry.getOrThrow(EndergyConduits.ELECTRUM_ENERGY), 8))
+            .pattern("BBB")
+            .pattern("IGI")
+            .pattern("BBB")
+            .define('B', EIOItems.CONDUIT_BINDER)
+            .define('G', EIOTags.Items.DUSTS_GRAINS_OF_INFINITY)
+            .define('I', EndergyRecipeConditions.tag("c:ingots/electrum"))
+            .unlockedBy("has_ingredient", InventoryChangeTrigger.TriggerInstance.hasItems(EIOItems.CONDUIT_BINDER))
+            .save(recipeOutput.withConditions(EndergyRecipeConditions.hasTag("c:ingots/electrum")), EnderIOEndergy.rl("electrum_energy_conduit"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ConduitBlockItem.getStackFor(conduitRegistry.getOrThrow(EndergyConduits.ENERGETIC_SILVER_ENERGY), 8))
+            .pattern("BBB")
+            .pattern("III")
+            .pattern("BBB")
+            .define('B', EIOItems.CONDUIT_BINDER)
+            .define('I', EndergyItems.ENERGETIC_SILVER_INGOT)
+            .unlockedBy("has_ingredient", InventoryChangeTrigger.TriggerInstance.hasItems(EIOItems.CONDUIT_BINDER))
+            .save(recipeOutput.withConditions(EndergyRecipeConditions.hasTag("c:ingots/silver")), EnderIOEndergy.rl("energetic_silver_energy_conduit"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ConduitBlockItem.getStackFor(conduitRegistry.getOrThrow(EndergyConduits.CRYSTALLINE_PINK_SLIME_ENERGY), 8))
+            .pattern("BBB")
+            .pattern("III")
+            .pattern("BBB")
+            .define('B', EIOItems.CONDUIT_BINDER)
+            .define('I', EndergyItems.CRYSTALLINE_PINK_SLIME_INGOT)
+            .unlockedBy("has_ingredient", InventoryChangeTrigger.TriggerInstance.hasItems(EIOItems.CONDUIT_BINDER))
+            .save(recipeOutput, EnderIOEndergy.rl("crystalline_pink_slime_energy_conduit"));
     }
 }

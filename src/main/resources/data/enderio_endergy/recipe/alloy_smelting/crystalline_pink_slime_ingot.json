@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "industrialforegoing"
+    }
+  ],
+  "type": "enderio:alloy_smelting",
+  "energy": 10000,
+  "experience": 0.3,
+  "inputs": [
+    {
+      "count": 1,
+      "tag": "c:dusts/grains_of_pizeallity"
+    },
+    {
+      "count": 1,
+      "item": "industrialforegoing:pink_slime_ingot"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "enderio_endergy:crystalline_pink_slime_ingot"
+  }
+}

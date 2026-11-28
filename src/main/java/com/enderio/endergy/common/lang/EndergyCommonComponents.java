@@ -10,6 +10,8 @@ public class EndergyCommonComponents {
 
     public static final MutableComponent TOTEMIC_CAPACITOR_TOOLTIP = create("tooltip", "totemic_capacitor/hint");
 
+    public static final MutableComponent STELLAR_SWORD_TOOLTIP = create("tooltip", "stellar_alloy_sword/hint");
+
     private static MutableComponent gui(String path) {
         return create("gui", path);
     }

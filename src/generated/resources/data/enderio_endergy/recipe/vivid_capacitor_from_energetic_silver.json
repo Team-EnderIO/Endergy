@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/silver"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "enderio_endergy:energetic_silver_capacitor"
+    },
+    "G": {
+      "tag": "c:dusts/glowstone"
+    },
+    "I": {
+      "item": "enderio_endergy:vivid_alloy_ingot"
+    }
+  },
+  "pattern": [
+    " I ",
+    "CGC",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio_endergy:vivid_capacitor"
+  }
+}

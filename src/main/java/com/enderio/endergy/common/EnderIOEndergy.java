@@ -1,5 +1,6 @@
 package com.enderio.endergy.common;
 
+import com.enderio.endergy.common.init.EndergyArmorMaterials;
 import com.enderio.endergy.common.init.EndergyBlocks;
 import com.enderio.endergy.common.init.EndergyCreativeTabs;
 import com.enderio.endergy.common.init.EndergyItems;
@@ -19,6 +20,7 @@ public class EnderIOEndergy {
     }
 
     public EnderIOEndergy(IEventBus eventBus) {
+        EndergyArmorMaterials.register(eventBus);
         EndergyItems.register(eventBus);
         EndergyBlocks.register(eventBus);
         EndergyCreativeTabs.register(eventBus);

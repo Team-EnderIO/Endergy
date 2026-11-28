@@ -38,6 +38,12 @@ public class EndergyLanguageProvider extends LanguageProvider {
         add(EndergyConduits.MELODIC_ENERGY, "Melodic Energy Conduit");
         add(EndergyConduits.STELLAR_ENERGY, "Stellar Energy Conduit");
 
+        add(EndergyConduits.ALUMINIUM_ENERGY, "Aluminium Energy Conduit");
+        add(EndergyConduits.SILVER_ENERGY, "Silver Energy Conduit");
+        add(EndergyConduits.ELECTRUM_ENERGY, "Electrum Energy Conduit");
+        add(EndergyConduits.ENERGETIC_SILVER_ENERGY, "Energetic Silver Energy Conduit");
+        add(EndergyConduits.CRYSTALLINE_PINK_SLIME_ENERGY, "Crystalline Pink Slime Energy Conduit");
+
         // Fluids
         add(EndergyConduits.CRYSTALLINE_FLUID, "Crystalline Fluid Conduit");
         add(EndergyConduits.MELODIC_FLUID, "Melodic Fluid Conduit");
@@ -70,7 +76,25 @@ public class EndergyLanguageProvider extends LanguageProvider {
         add(EndergyItems.STELLAR_ALLOY_BALL.get(), "Stellar Alloy Grinding Ball");
         add(EndergyItems.VIVID_ALLOY_BALL.get(), "Vivid Alloy Grinding Ball");
 
+        add(EndergyItems.ENERGETIC_SILVER_INGOT.get(), "Energetic Silver Ingot");
+        add(EndergyItems.ENERGETIC_SILVER_NUGGET.get(), "Energetic Silver Nugget");
+        add(EndergyItems.ENERGETIC_SILVER_BALL.get(), "Energetic Silver Grinding Ball");
+        add(EndergyItems.CRYSTALLINE_PINK_SLIME_INGOT.get(), "Crystalline Pink Slime Ingot");
+        add(EndergyItems.CRYSTALLINE_PINK_SLIME_NUGGET.get(), "Crystalline Pink Slime Nugget");
+        add(EndergyItems.CRYSTALLINE_PINK_SLIME_BALL.get(), "Crystalline Pink Slime Grinding Ball");
+
+        // Stellar Alloy Equipment
+        add(EndergyItems.STELLAR_ALLOY_SWORD.get(), "The Ender Mark IV");
+        add(EndergyItems.STELLAR_ALLOY_PICKAXE.get(), "Stellar Pickaxe");
+        add(EndergyItems.STELLAR_ALLOY_AXE.get(), "Stellar Axe");
+        add(EndergyItems.STELLAR_ALLOY_HELMET.get(), "Stellar Helmet");
+        add(EndergyItems.STELLAR_ALLOY_CHESTPLATE.get(), "Stellar Chestplate");
+        add(EndergyItems.STELLAR_ALLOY_LEGGINGS.get(), "Stellar Leggings");
+        add(EndergyItems.STELLAR_ALLOY_BOOTS.get(), "Stellar Boots");
+
         // Capacitors
+        add(EndergyItems.SILVER_CAPACITOR.get(), "Silver Capacitor");
+        add(EndergyItems.ENERGETIC_SILVER_CAPACITOR.get(), "Energetic Silver Capacitor");
         add(EndergyItems.GRAINY_CAPACITOR.get(), "Grainy Capacitor");
         add(EndergyItems.VIVID_CAPACITOR.get(), "Vivid Capacitor");
         add(EndergyItems.CRYSTALLINE_CAPACITOR.get(), "Crystalline Capacitor");
@@ -86,9 +110,12 @@ public class EndergyLanguageProvider extends LanguageProvider {
         add(EndergyBlocks.MELODIC_ALLOY_BLOCK.get(), "Melodic Alloy Block");
         add(EndergyBlocks.STELLAR_ALLOY_BLOCK.get(), "Stellar Alloy Block");
         add(EndergyBlocks.VIVID_ALLOY_BLOCK.get(), "Vivid Alloy Block");
+        add(EndergyBlocks.ENERGETIC_SILVER_BLOCK.get(), "Energetic Silver Block");
+        add(EndergyBlocks.CRYSTALLINE_PINK_SLIME_BLOCK.get(), "Crystalline Pink Slime Block");
     }
 
     private void addCommonLang() {
+        add(EndergyCommonComponents.STELLAR_SWORD_TOOLTIP, "After 47 attempts, Randalf finally made the ultimate weapon!");
         add(EndergyCommonComponents.CREATIVE_TAB_TITLE, "Endergy");
         add(EndergyCommonComponents.TOTEMIC_CAPACITOR_TOOLTIP, "Can be enchanted with Efficiency to increase the modifier.");
     }

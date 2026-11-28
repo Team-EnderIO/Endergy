@@ -25,6 +25,8 @@ public class EndergyBlocks {
     public static final DeferredBlock<Block> MELODIC_ALLOY_BLOCK = registerMetalBlock("melodic_alloy_block");
     public static final DeferredBlock<Block> STELLAR_ALLOY_BLOCK = registerMetalBlock("stellar_alloy_block");
     public static final DeferredBlock<Block> VIVID_ALLOY_BLOCK = registerMetalBlock("vivid_alloy_block");
+    public static final DeferredBlock<Block> ENERGETIC_SILVER_BLOCK = registerMetalBlock("energetic_silver_block");
+    public static final DeferredBlock<Block> CRYSTALLINE_PINK_SLIME_BLOCK = registerMetalBlock("crystalline_pink_slime_block");
 
     private static DeferredBlock<Block> registerMetalBlock(String name) {
         return registerWithItem(name, Block::new,
